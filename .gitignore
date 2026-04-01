@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.env
+
+# Node.js
+node_modules/
+npm-debug.log*
+
+# Output (generated static site)
+output/
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
+# Secrets
+*.env
+.env.*
+secrets.json
+
+# Claude Code settings (contains API tokens)
+.claude/settings.json
+.mcp.json
