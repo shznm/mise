@@ -1,0 +1,325 @@
+[
+  {
+    "id": "335c4da1-71b1-8100-818e-eb7e15bfee65",
+    "slug": "ホシノ天然酵母パンドミ",
+    "name": "ホシノ天然酵母パン・ド・ミ",
+    "genre": "パン",
+    "categories": [
+      "食パン・パンドミ"
+    ],
+    "tags": [
+      "天然酵母",
+      "低温長時間発酵",
+      "オーバーナイト",
+      "HB使用",
+      "国産小麦"
+    ],
+    "source": "オリジナル",
+    "source_url": "",
+    "source_label": "",
+    "cook_time": 20,
+    "total_time": "4日（月夜〜木朝）うち作業20分",
+    "difficulty": "ふつう",
+    "serving": "1斤",
+    "rating": "",
+    "last_cooked": null,
+    "thumbnail": "",
+    "sections": {
+      "concept": [
+        "小麦の香り重視のリーン系パン・ド・ミ。ホシノ天然酵母の麹の香りと国産小麦の風味を最大限に引き出す。"
+      ],
+      "ingredients": [
+        {
+          "name": "強力粉（キタノカオリ推奨）",
+          "amount": "250g"
+        },
+        {
+          "name": "砂糖",
+          "amount": "10g"
+        },
+        {
+          "name": "バター（無塩）",
+          "amount": "10g"
+        },
+        {
+          "name": "塩",
+          "amount": "5g"
+        },
+        {
+          "name": "水",
+          "amount": "185〜190mL"
+        },
+        {
+          "name": "ホシノ生種",
+          "amount": "24g"
+        }
+      ],
+      "steps": [],
+      "schedule": [
+        {
+          "subheading": "プランA（全自動・推奨）",
+          "time": "月曜夜 21:00",
+          "desc": "生種おこしスタート（作業5分）"
+        },
+        {
+          "subheading": "プランA（全自動・推奨）",
+          "time": "火曜夜 21:00",
+          "desc": "生種完成 → 冷蔵庫へ（作業5分）"
+        },
+        {
+          "subheading": "プランA（全自動・推奨）",
+          "time": "水曜夜 23:30",
+          "desc": "材料＋生種セット → HB天然酵母食パンコース（作業10分）"
+        },
+        {
+          "subheading": "プランA（全自動・推奨）",
+          "time": "木曜朝 6:30",
+          "desc": "焼き上がり"
+        },
+        {
+          "subheading": "プランB（冷蔵オーバーナイト）",
+          "time": "月曜夜 21:00",
+          "desc": "生種おこしスタート"
+        },
+        {
+          "subheading": "プランB（冷蔵オーバーナイト）",
+          "time": "火曜夜 21:00",
+          "desc": "生種完成 → 冷蔵庫へ"
+        },
+        {
+          "subheading": "プランB（冷蔵オーバーナイト）",
+          "time": "水曜夜 21:00",
+          "desc": "HBねり15〜20分 → ラップして冷蔵庫へ"
+        },
+        {
+          "subheading": "プランB（冷蔵オーバーナイト）",
+          "time": "木曜朝 6:30",
+          "desc": "冷蔵庫から出す（30秒）"
+        },
+        {
+          "subheading": "プランB（冷蔵オーバーナイト）",
+          "time": "木曜夜 21:00",
+          "desc": "2倍膨張確認 → HB焼き（50〜60分）"
+        }
+      ],
+      "tips": [
+        "国産小麦（キタノカオリ）推奨。春よ恋でもOK",
+        "全粒粉10〜15%ブレンドで香り高くなる",
+        "夏場は冷水使用、水量10mL減",
+        "生種は1〜2週間で使い切る",
+        "焼き色「淡」推奨",
+        "⚠️ パナソニックHBの「パン・ド・ミ」コースでは天然酵母使用不可。「天然酵母食パン」コースを使用すること"
+      ],
+      "log": [
+        "| 日付 | 条件メモ | 結果・感想 |\n|---|---|---|"
+      ],
+      "images": [],
+      "other": []
+    }
+  },
+  {
+    "id": "335c4da1-71b1-8129-88d7-e0be653a4524",
+    "slug": "デンマークベーカリー-フランス食パン風",
+    "name": "デンマークベーカリー フランス食パン風",
+    "genre": "パン",
+    "categories": [
+      "食パン・パンドミ",
+      "フランスパン・ハード系"
+    ],
+    "tags": [
+      "天然酵母",
+      "低温長時間発酵",
+      "オーバーナイト",
+      "HB使用",
+      "砂糖不使用",
+      "バター不使用"
+    ],
+    "source": "オリジナル",
+    "source_url": "",
+    "source_label": "デンマークベーカリー（練馬）のフランス食パンを参考に再現",
+    "cook_time": 25,
+    "total_time": "4日（月夜〜木夜）うち作業40分",
+    "difficulty": "こだわり",
+    "serving": "1斤",
+    "rating": "",
+    "last_cooked": null,
+    "thumbnail": "",
+    "sections": {
+      "concept": [
+        "デンマークベーカリーのフランス食パンの再現。原材料は小麦粉・パン酵母・食塩の3つだけ。「フランスパンを食パンにしたら」が原点。1CW系強力粉＋フランスパン用粉のブレンドでトースト時のパリッと感が特徴。"
+      ],
+      "ingredients": [
+        {
+          "name": "強力粉（1CW系: スーパーキング or ゴールデンヨット）",
+          "amount": "175g"
+        },
+        {
+          "name": "準強力粉（リスドォル or タイプER）",
+          "amount": "75g"
+        },
+        {
+          "name": "塩",
+          "amount": "5g"
+        },
+        {
+          "name": "水",
+          "amount": "175〜180mL"
+        },
+        {
+          "name": "ホシノ生種",
+          "amount": "24g"
+        },
+        {
+          "name": "モルトパウダー",
+          "amount": "小さじ1/4"
+        },
+        {
+          "name": "（国産代替",
+          "amount": "キタノカオリ175g＋タイプER 75g）"
+        }
+      ],
+      "steps": [],
+      "schedule": [
+        {
+          "subheading": "プランB推奨（砂糖ゼロ生地はHB全自動だと膨らみ不足リスクあり）",
+          "time": "月曜夜 21:00",
+          "desc": "生種おこしスタート（作業5分）"
+        },
+        {
+          "subheading": "プランB推奨（砂糖ゼロ生地はHB全自動だと膨らみ不足リスクあり）",
+          "time": "火曜夜 21:00",
+          "desc": "生種完成 → 冷蔵庫へ（作業5分）"
+        },
+        {
+          "subheading": "プランB推奨（砂糖ゼロ生地はHB全自動だと膨らみ不足リスクあり）",
+          "time": "水曜夜 21:00",
+          "desc": "HBねり15分 → ラップして冷蔵庫へ（作業25分）"
+        },
+        {
+          "subheading": "プランB推奨（砂糖ゼロ生地はHB全自動だと膨らみ不足リスクあり）",
+          "time": "木曜朝 6:30",
+          "desc": "冷蔵庫から出す（30秒）"
+        },
+        {
+          "subheading": "プランB推奨（砂糖ゼロ生地はHB全自動だと膨らみ不足リスクあり）",
+          "time": "木曜夜 21:00",
+          "desc": "膨らみ確認（1.5〜1.8倍）→ HB焼き（50〜60分）"
+        }
+      ],
+      "tips": [
+        "モルトパウダーが発酵安定のカギ（砂糖ゼロ生地の栄養源）",
+        "強力粉70%＋準強力粉30%がデンマークベーカリーの配合に近い",
+        "こね15分厳守。こねすぎるとフランスパンのサクッと感が出ない",
+        "焼き色は「標準〜濃」推奨（クラストのパリッと感が命）",
+        "膨らみ1.5〜1.8倍で十分（2倍まで待たない）",
+        "夏場の室温復温は過発酵注意。エアコン管理推奨",
+        "🍞 トーストが絶対おすすめ"
+      ],
+      "log": [
+        "| 日付 | 条件メモ | 結果・感想 |\n|---|---|---|"
+      ],
+      "images": [],
+      "other": []
+    }
+  },
+  {
+    "id": "335c4da1-71b1-8161-9580-e76e4262d92d",
+    "slug": "基本のチキンカレー",
+    "name": "基本のチキンカレー",
+    "genre": "料理",
+    "categories": [
+      "エスニック・アジア"
+    ],
+    "tags": [
+      "フライパン",
+      "時短"
+    ],
+    "source": "外部レシピ",
+    "source_url": "https://info.erickcurry.jp/column/788/",
+    "source_label": "エリックカレー公式コラム",
+    "cook_time": 20,
+    "total_time": "約20分",
+    "difficulty": "かんたん",
+    "serving": "2人前（仕上がり480g）",
+    "rating": "",
+    "last_cooked": null,
+    "thumbnail": "https://prod-files-secure.s3.us-west-2.amazonaws.com/22b6da3b-3069-4a6a-be68-7dfddca43605/7eb7166f-6bb4-4d7b-a084-05d7b472eae6/esj003_4_01.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466VBH56BAA%2F20260401%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260401T082618Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEIf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCIQCJkyuiCYcoGDigwMZhai%2BjuUBf0sgYd871viKj9bT4dwIgKn%2FSJbanuk%2B1ypYrhHhj1CEh0sMhMtitoX7wEeta94Qq%2FwMIUBAAGgw2Mzc0MjMxODM4MDUiDI3I%2Fr8HeV19509LbCrcA6j3qBQx48%2BlMNEb41o4HP14E4V7SvWESMLHxnsEx2bpFz2kFNTFUe5Xtu03xLPMjYaySOZYj7m9QWFLD0lqTCa3lKGG9zPRungOoCpmBvCPmueLIL4zoxq5oaN9gFB3W4cTcfH7nCPY1Bm8ObrH%2Bx7r5NV0Mp%2BhMBBbqFMBkDEq%2BuctRkWS2dtAjWJCLZg623zdYEbQVP7E6zo1Uu9m3rv1f6lJuEv%2B8ITYrtIhCMsj1Rk%2FUznso5AD%2BLjZQBo9RKRzBSo80ek8YWX2vxb39o9j3Xow2ngYxt%2BqzjGOGhIQFvt4VVjfdC4HyM908HsQkpAjhlNrS5qt9dIy%2BQvUVouZY25gZPr4Xb%2F7dk7XXh21UsLNHhZvkpGAXwmrCaYIb4mWjEhA1Fes8Sgcfs9xCJrhg0QOqjcHfCReKfopJqb6%2BKrtrPqGg%2FUWR2ZMrAx8FV0WW5fiE%2BBzDH8AYRFZFcH3IeKnxMXvwhxT7UTMizBOtH9TdwySg9Op%2BptW47O5VTp%2BAiZGhYUrXjh3Ok3LRNf1BC1wX6qERBMMfar2ii8uafJ37Gev4usMWhI17GCeNABUYWXPbGa7QiXAdQC8h6wxDBSs4B1RbAqSpdV4sQ3KxTMdluTKuCdQNq4sMNyMs84GOqUBv9YeYB1b%2BCDFdvqkybWsak7msFdXYGs%2FQqKGRFcBwMZfa3Q%2BNhvSqA%2B%2FqIRopzrC4Hgz8PEeY2rgXVKAUbz57zpNA%2FL5bW7T%2FxEEJ5bWKpmPfMSID99lBgeLylLUtNsmRme87le7olSi0BoHRqq2UZ89enpdhpRTO8qDKEvSTWOSx1aOnFrvfgLUeKxGrcqo1PAGdo8EZjtcgL0O7gHMb0TirFtZ&X-Amz-Signature=73cc339914ed148d2838df47a372a6da28e562a2d7abd9b1b05c06560aae85fb&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+    "sections": {
+      "concept": [],
+      "ingredients": [
+        {
+          "name": "サラダオイル",
+          "amount": "30cc"
+        },
+        {
+          "name": "玉ねぎ（みじん切り）",
+          "amount": "120g"
+        },
+        {
+          "name": "おろしにんにく",
+          "amount": "5g"
+        },
+        {
+          "name": "おろししょうが",
+          "amount": "5g"
+        },
+        {
+          "name": "トマト（ざく切り）",
+          "amount": "80g"
+        },
+        {
+          "name": "塩",
+          "amount": "5g（小さじ1）"
+        },
+        {
+          "name": "カレーパウダー",
+          "amount": "8g（小さじ4）"
+        },
+        {
+          "name": "鶏モモ肉（皮なし・大きめ一口大）",
+          "amount": "200g"
+        },
+        {
+          "name": "水",
+          "amount": "100cc"
+        }
+      ],
+      "steps": [
+        "玉ねぎをみじん切り、トマトをざく切り、鶏肉は皮を除いて大きめの一口大に切る",
+        "フライパンにオイル・玉ねぎ・にんにく・しょうがを入れ中火で加熱し、音が立ったら蓋をして弱火で5分蒸し煮",
+        "トマトを加えて中火で炒め、煮崩れたら塩とカレーパウダーを加えて炒める",
+        "全体がねっとりまとまり油が滲んだら、鶏肉を加えて表面の色が変わるまで炒める",
+        "水を加えて沸騰後、蓋をして弱火で10分煮込む"
+      ],
+      "schedule": [],
+      "tips": [
+        "にんにく・しょうがはチューブでも可",
+        "鶏肉は加熱で縮むので、やや大きめに切る",
+        "フライパンは500ml以上のサイズを使用",
+        "油が滲み出る「ブニャオ」の状態になるまでしっかり炒めるのがコク出しのカギ"
+      ],
+      "log": [
+        "| 日付 | 条件メモ | 結果・感想 |\n|---|---|---|"
+      ],
+      "images": [
+        {
+          "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/22b6da3b-3069-4a6a-be68-7dfddca43605/e013d5c5-9489-4b25-90ab-703378eafe1d/2_000000000027.avif?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466XOYKOL7U%2F20260401%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260401T082619Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEIj%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCIQDPpasazKaQFkKlJDhVOO5YPqb8rvpXSFGsAYSU9fNx8wIgRiEQnmHN8MWDImgPJk4vN9EDlQ1ECW85gmbpxjkQ43Eq%2FwMIURAAGgw2Mzc0MjMxODM4MDUiDHCeM9v2AkpPqBwPsSrcA6rGIFE%2FKWaGIdX3c7m4kJ6Xki6d84Rr8uRuhr0Iryxwr39PDUjil6lDadeU%2BjTfkPVe8V0sGPGHUlI3XFEJzMSRNlZN4xoq%2BDcAp48eQxdRInP4nqNrPiEUXGKyRqlsV8gchWvFfHV5i0VMWu0bf8qdMtdKfjWYcQt4RJlItmfSSmSqKIyu5MO1N5s3v7lJrKqomouLbtCqBH1nRfWLKV6S%2Fzb%2BhVilwBlmQDK2qVwzFk9tiJjyTJ3tZnkHjY7vyTLgFjn2yToU%2BXlZJjM58Eeb7oTncyR%2FvtgKxHvN0LItWZLURxV%2FKpDVzE3RoGC91tEi%2BY4PeChfUk59uPiift8Z0pjRU6SxYz9H8ItjS83pw7TSfNnYd5RsNiV%2FSJjh6YaSe7GvjR0KRnbRqnMxmMW4ui6asSCs89x0wLIHaVu8se0iczDLf3jrDpojIUHNVlg0n%2FZfyY4CYL7AdbncTez8hrdikdaaLkzPzap4evMlO1lz3eJWOjKgUTU%2Fou0RfUDF%2Fxs%2Bzt9FQQJnjym1Qv3e2nMpEghkFVXMflf21sE0bdXC1LmTvo2SKyG%2Fpq0dxPKLJaCZF12BJE5AVpQmBe9wnx0ZlNqAC9%2B%2FQLLEftJlVqLjrYBoy5%2BQgGXwMKeds84GOqUBPsA25Fwbi6I28HGUBZX75%2FzHkgSpjfviViHOpn274q1erg73iyat50harlXWRRvYxrWBWIKSxq1yJ5gwO684evq8639Gu1C4LBuIeI9hhcmoZiHGy0Fwsqb25fAGKnx4x8MSKml833Wme%2FutJyfaEma2AC0AV1aEaCqsJNrDe%2FO%2FaI4sXSspgcNlGv2gY7DhywgsVEqORYekrzANs0laeHlZpCEx&X-Amz-Signature=663e6eb894ea2d66aab698b56300a79ffc0ec9e86aeebdcdbdd663e0e3fce1ee&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+          "caption": "ぱうだー"
+        },
+        {
+          "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/22b6da3b-3069-4a6a-be68-7dfddca43605/0b1c9bb8-4c5e-461b-aff0-66e32567a9d2/3_000000000027.avif?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466XOYKOL7U%2F20260401%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260401T082619Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEIj%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCIQDPpasazKaQFkKlJDhVOO5YPqb8rvpXSFGsAYSU9fNx8wIgRiEQnmHN8MWDImgPJk4vN9EDlQ1ECW85gmbpxjkQ43Eq%2FwMIURAAGgw2Mzc0MjMxODM4MDUiDHCeM9v2AkpPqBwPsSrcA6rGIFE%2FKWaGIdX3c7m4kJ6Xki6d84Rr8uRuhr0Iryxwr39PDUjil6lDadeU%2BjTfkPVe8V0sGPGHUlI3XFEJzMSRNlZN4xoq%2BDcAp48eQxdRInP4nqNrPiEUXGKyRqlsV8gchWvFfHV5i0VMWu0bf8qdMtdKfjWYcQt4RJlItmfSSmSqKIyu5MO1N5s3v7lJrKqomouLbtCqBH1nRfWLKV6S%2Fzb%2BhVilwBlmQDK2qVwzFk9tiJjyTJ3tZnkHjY7vyTLgFjn2yToU%2BXlZJjM58Eeb7oTncyR%2FvtgKxHvN0LItWZLURxV%2FKpDVzE3RoGC91tEi%2BY4PeChfUk59uPiift8Z0pjRU6SxYz9H8ItjS83pw7TSfNnYd5RsNiV%2FSJjh6YaSe7GvjR0KRnbRqnMxmMW4ui6asSCs89x0wLIHaVu8se0iczDLf3jrDpojIUHNVlg0n%2FZfyY4CYL7AdbncTez8hrdikdaaLkzPzap4evMlO1lz3eJWOjKgUTU%2Fou0RfUDF%2Fxs%2Bzt9FQQJnjym1Qv3e2nMpEghkFVXMflf21sE0bdXC1LmTvo2SKyG%2Fpq0dxPKLJaCZF12BJE5AVpQmBe9wnx0ZlNqAC9%2B%2FQLLEftJlVqLjrYBoy5%2BQgGXwMKeds84GOqUBPsA25Fwbi6I28HGUBZX75%2FzHkgSpjfviViHOpn274q1erg73iyat50harlXWRRvYxrWBWIKSxq1yJ5gwO684evq8639Gu1C4LBuIeI9hhcmoZiHGy0Fwsqb25fAGKnx4x8MSKml833Wme%2FutJyfaEma2AC0AV1aEaCqsJNrDe%2FO%2FaI4sXSspgcNlGv2gY7DhywgsVEqORYekrzANs0laeHlZpCEx&X-Amz-Signature=445018ed71e3edb4c41c7f9ac8c0d8ccc7eb4f71d79e63e34852a12565421cbc&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+          "caption": "お粉"
+        },
+        {
+          "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/22b6da3b-3069-4a6a-be68-7dfddca43605/c5d5229c-a34e-444b-a138-19eb250b15db/esj003_4_01.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466XOYKOL7U%2F20260401%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260401T082619Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEIj%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCIQDPpasazKaQFkKlJDhVOO5YPqb8rvpXSFGsAYSU9fNx8wIgRiEQnmHN8MWDImgPJk4vN9EDlQ1ECW85gmbpxjkQ43Eq%2FwMIURAAGgw2Mzc0MjMxODM4MDUiDHCeM9v2AkpPqBwPsSrcA6rGIFE%2FKWaGIdX3c7m4kJ6Xki6d84Rr8uRuhr0Iryxwr39PDUjil6lDadeU%2BjTfkPVe8V0sGPGHUlI3XFEJzMSRNlZN4xoq%2BDcAp48eQxdRInP4nqNrPiEUXGKyRqlsV8gchWvFfHV5i0VMWu0bf8qdMtdKfjWYcQt4RJlItmfSSmSqKIyu5MO1N5s3v7lJrKqomouLbtCqBH1nRfWLKV6S%2Fzb%2BhVilwBlmQDK2qVwzFk9tiJjyTJ3tZnkHjY7vyTLgFjn2yToU%2BXlZJjM58Eeb7oTncyR%2FvtgKxHvN0LItWZLURxV%2FKpDVzE3RoGC91tEi%2BY4PeChfUk59uPiift8Z0pjRU6SxYz9H8ItjS83pw7TSfNnYd5RsNiV%2FSJjh6YaSe7GvjR0KRnbRqnMxmMW4ui6asSCs89x0wLIHaVu8se0iczDLf3jrDpojIUHNVlg0n%2FZfyY4CYL7AdbncTez8hrdikdaaLkzPzap4evMlO1lz3eJWOjKgUTU%2Fou0RfUDF%2Fxs%2Bzt9FQQJnjym1Qv3e2nMpEghkFVXMflf21sE0bdXC1LmTvo2SKyG%2Fpq0dxPKLJaCZF12BJE5AVpQmBe9wnx0ZlNqAC9%2B%2FQLLEftJlVqLjrYBoy5%2BQgGXwMKeds84GOqUBPsA25Fwbi6I28HGUBZX75%2FzHkgSpjfviViHOpn274q1erg73iyat50harlXWRRvYxrWBWIKSxq1yJ5gwO684evq8639Gu1C4LBuIeI9hhcmoZiHGy0Fwsqb25fAGKnx4x8MSKml833Wme%2FutJyfaEma2AC0AV1aEaCqsJNrDe%2FO%2FaI4sXSspgcNlGv2gY7DhywgsVEqORYekrzANs0laeHlZpCEx&X-Amz-Signature=8a1e640eb55ac5401d50e0233426e8a8883a164569952c913768133a5bc0944b&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+          "caption": "できあがり"
+        },
+        {
+          "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/22b6da3b-3069-4a6a-be68-7dfddca43605/85d7bffc-54cb-486c-98bd-ca37cec0566b/esj004-d2.avif?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466XOYKOL7U%2F20260401%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260401T082619Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEIj%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCIQDPpasazKaQFkKlJDhVOO5YPqb8rvpXSFGsAYSU9fNx8wIgRiEQnmHN8MWDImgPJk4vN9EDlQ1ECW85gmbpxjkQ43Eq%2FwMIURAAGgw2Mzc0MjMxODM4MDUiDHCeM9v2AkpPqBwPsSrcA6rGIFE%2FKWaGIdX3c7m4kJ6Xki6d84Rr8uRuhr0Iryxwr39PDUjil6lDadeU%2BjTfkPVe8V0sGPGHUlI3XFEJzMSRNlZN4xoq%2BDcAp48eQxdRInP4nqNrPiEUXGKyRqlsV8gchWvFfHV5i0VMWu0bf8qdMtdKfjWYcQt4RJlItmfSSmSqKIyu5MO1N5s3v7lJrKqomouLbtCqBH1nRfWLKV6S%2Fzb%2BhVilwBlmQDK2qVwzFk9tiJjyTJ3tZnkHjY7vyTLgFjn2yToU%2BXlZJjM58Eeb7oTncyR%2FvtgKxHvN0LItWZLURxV%2FKpDVzE3RoGC91tEi%2BY4PeChfUk59uPiift8Z0pjRU6SxYz9H8ItjS83pw7TSfNnYd5RsNiV%2FSJjh6YaSe7GvjR0KRnbRqnMxmMW4ui6asSCs89x0wLIHaVu8se0iczDLf3jrDpojIUHNVlg0n%2FZfyY4CYL7AdbncTez8hrdikdaaLkzPzap4evMlO1lz3eJWOjKgUTU%2Fou0RfUDF%2Fxs%2Bzt9FQQJnjym1Qv3e2nMpEghkFVXMflf21sE0bdXC1LmTvo2SKyG%2Fpq0dxPKLJaCZF12BJE5AVpQmBe9wnx0ZlNqAC9%2B%2FQLLEftJlVqLjrYBoy5%2BQgGXwMKeds84GOqUBPsA25Fwbi6I28HGUBZX75%2FzHkgSpjfviViHOpn274q1erg73iyat50harlXWRRvYxrWBWIKSxq1yJ5gwO684evq8639Gu1C4LBuIeI9hhcmoZiHGy0Fwsqb25fAGKnx4x8MSKml833Wme%2FutJyfaEma2AC0AV1aEaCqsJNrDe%2FO%2FaI4sXSspgcNlGv2gY7DhywgsVEqORYekrzANs0laeHlZpCEx&X-Amz-Signature=4b6d39ba28c2fdaae282cead8f87d0b85e024f3b4d950f76a45677c13f0f9a87&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+          "caption": "お粉2種"
+        }
+      ],
+      "other": []
+    }
+  }
+]

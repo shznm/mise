@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mise — My Recipe Base</title>
+  <link rel="stylesheet" href="styles.css">
+  <meta name="description" content="Mise — パーソナルレシピベース">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="site-header-inner">
+      <span class="site-logo">Mi<span>se</span></span>
+      <input class="search-box" type="search" placeholder="レシピを検索…" id="searchInput" autocomplete="off">
+      <div class="view-toggle" role="group" aria-label="表示切替">
+        <button class="view-btn active" id="btnGrid" title="グリッド表示" aria-pressed="true">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+            <rect x="1" y="1" width="6" height="6" rx="1"/><rect x="9" y="1" width="6" height="6" rx="1"/>
+            <rect x="1" y="9" width="6" height="6" rx="1"/><rect x="9" y="9" width="6" height="6" rx="1"/>
+          </svg>
+        </button>
+        <button class="view-btn" id="btnList" title="リスト表示" aria-pressed="false">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+            <rect x="1" y="2" width="14" height="3" rx="1"/><rect x="1" y="7" width="14" height="3" rx="1"/>
+            <rect x="1" y="12" width="14" height="3" rx="1"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="filter-bar" aria-label="ジャンルフィルター">
+    <div class="filter-bar-inner">
+      <button class="filter-btn active" data-genre="">すべて</button>
+<button class="filter-btn" data-genre="パン">パン</button>
+<button class="filter-btn" data-genre="料理">料理</button>
+<button class="filter-btn" data-genre="お菓子・スイーツ">お菓子・スイーツ</button>
+<button class="filter-btn" data-genre="発酵食品">発酵食品</button>
+<button class="filter-btn" data-genre="飲み物">飲み物</button>
+
+    </div>
+  </nav>
+
+  <main>
+    <div class="recipe-grid" id="recipeGrid">
+    <a class="recipe-card-mini" href="recipes/ホシノ天然酵母パンドミ.html" data-genre="パン" data-name="ホシノ天然酵母パン・ド・ミ" data-cats="食パン・パンドミ">
+      <div class="card-thumb-placeholder">🍞</div>
+      <div class="card-body">
+        <span class="card-genre badge--bread">パン</span>
+        <p class="card-name">ホシノ天然酵母パン・ド・ミ</p>
+        <p class="card-meta">20分 · ふつう</p>
+      </div>
+    </a>
+    <a class="recipe-card-mini" href="recipes/デンマークベーカリー-フランス食パン風.html" data-genre="パン" data-name="デンマークベーカリー フランス食パン風" data-cats="食パン・パンドミ, フランスパン・ハード系">
+      <div class="card-thumb-placeholder">🍞</div>
+      <div class="card-body">
+        <span class="card-genre badge--bread">パン</span>
+        <p class="card-name">デンマークベーカリー フランス食パン風</p>
+        <p class="card-meta">25分 · こだわり</p>
+      </div>
+    </a>
+    <a class="recipe-card-mini" href="recipes/基本のチキンカレー.html" data-genre="料理" data-name="基本のチキンカレー" data-cats="エスニック・アジア">
+      <img class="card-thumb" src="images/基本のチキンカレー.jpg" alt="基本のチキンカレー" loading="lazy">
+      <div class="card-body">
+        <span class="card-genre badge--cooking">料理</span>
+        <p class="card-name">基本のチキンカレー</p>
+        <p class="card-meta">20分 · かんたん</p>
+      </div>
+    </a>
+
+      <p class="empty-state" id="emptyState" style="display:none">レシピが見つかりませんでした</p>
+    </div>
+  </main>
+
+  <div class="build-area">
+    <button class="build-btn" id="buildBtn" title="サイトをビルド">↺</button>
+    <span class="build-msg" id="buildMsg" style="display:none"></span>
+  </div>
+
+  <script>
+    const cards = Array.from(document.querySelectorAll('.recipe-card-mini'));
+    const emptyState = document.getElementById('emptyState');
+    const grid = document.getElementById('recipeGrid');
+    let currentGenre = '';
+    let currentQuery = '';
+
+    // ── フィルター ──
+    function filterCards() {
+      let visible = 0;
+      cards.forEach(card => {
+        const genre = card.dataset.genre || '';
+        const name = (card.dataset.name || '').toLowerCase();
+        const cats = (card.dataset.cats || '').toLowerCase();
+        const matchGenre = !currentGenre || genre === currentGenre;
+        const matchQuery = !currentQuery || name.includes(currentQuery) || cats.includes(currentQuery);
+        const show = matchGenre && matchQuery;
+        card.style.display = show ? '' : 'none';
+        if (show) visible++;
+      });
+      emptyState.style.display = visible === 0 ? '' : 'none';
+    }
+
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentGenre = btn.dataset.genre;
+        filterCards();
+      });
+    });
+
+    document.getElementById('searchInput').addEventListener('input', e => {
+      currentQuery = e.target.value.toLowerCase().trim();
+      filterCards();
+    });
+
+    // ── ビュー切替 ──
+    const btnGrid = document.getElementById('btnGrid');
+    const btnList = document.getElementById('btnList');
+    const VIEW_KEY = 'mise-view';
+
+    function setView(mode) {
+      if (mode === 'list') {
+        grid.classList.add('list-view');
+        btnList.classList.add('active');
+        btnList.setAttribute('aria-pressed', 'true');
+        btnGrid.classList.remove('active');
+        btnGrid.setAttribute('aria-pressed', 'false');
+      } else {
+        grid.classList.remove('list-view');
+        btnGrid.classList.add('active');
+        btnGrid.setAttribute('aria-pressed', 'true');
+        btnList.classList.remove('active');
+        btnList.setAttribute('aria-pressed', 'false');
+      }
+      localStorage.setItem(VIEW_KEY, mode);
+    }
+
+    btnGrid.addEventListener('click', () => setView('grid'));
+    btnList.addEventListener('click', () => setView('list'));
+
+    // 前回の設定を復元
+    const savedView = localStorage.getItem(VIEW_KEY);
+    if (savedView === 'list') setView('list');
+
+    // ── ビルドボタン ──
+    const REPO    = 'shznm/mise';
+    const WORKFLOW = 'build.yml';
+    const TOKEN_KEY = 'mise-gh-token';
+    const buildBtn  = document.getElementById('buildBtn');
+    const buildMsg  = document.getElementById('buildMsg');
+
+    function showMsg(text, color) {
+      buildMsg.textContent = text;
+      buildMsg.style.color = color || 'var(--text-muted)';
+      buildMsg.style.display = 'block';
+      setTimeout(() => { buildMsg.style.display = 'none'; }, 6000);
+    }
+
+    buildBtn.addEventListener('click', async () => {
+      let token = localStorage.getItem(TOKEN_KEY);
+      if (!token) {
+        token = prompt('GitHub Personal Access Token を入力してください\n（workflow スコープが必要です）');
+        if (!token) return;
+        localStorage.setItem(TOKEN_KEY, token.trim());
+      }
+      buildBtn.disabled = true;
+      buildBtn.textContent = '…';
+      try {
+        const res = await fetch(
+          `https://api.github.com/repos/${REPO}/actions/workflows/${WORKFLOW}/dispatches`,
+          {
+            method: 'POST',
+            headers: {
+              'Authorization': `Bearer ${token}`,
+              'Accept': 'application/vnd.github+json',
+              'Content-Type': 'application/json',
+            },
+            body: JSON.stringify({ ref: 'main' }),
+          }
+        );
+        if (res.status === 204) {
+          showMsg('ビルドを開始しました（数分後に反映されます）', 'var(--accent)');
+        } else if (res.status === 401) {
+          localStorage.removeItem(TOKEN_KEY);
+          showMsg('トークンが無効です。もう一度クリックして再入力してください', '#c0392b');
+        } else {
+          showMsg(`エラー: ${res.status}`, '#c0392b');
+        }
+      } catch(e) {
+        showMsg('ネットワークエラー', '#c0392b');
+      } finally {
+        buildBtn.disabled = false;
+        buildBtn.textContent = '↺';
+      }
+    });
+  </script>
+
+</body>
+</html>
